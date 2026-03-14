@@ -1,0 +1,163 @@
+.asosiy{
+    width: 100%;
+    height: 150vh;
+}
+.a1{
+    width: 100%;
+    height: 100%;
+}
+.img-page{
+    width: 95%;
+    height: 33%;
+    transform: translateY(-300px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin: auto;
+}
+.div-1{
+    width: 280px;
+    height: 68%;
+    border: 1px solid rgb(160, 160, 160);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.img22{
+    width: 96%;
+    height: 150px;
+    transform: translateY(10px);
+}
+.btn-2{
+    width: 95%;
+    height: 50px;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 17px;
+    background: #0f766e;
+    cursor: pointer;
+}
+.text-22{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translateY(-660px);
+}
+.text-23{
+    font-size: 35px;
+}
+.width-11{
+    width: 93%;
+    height: 80%;
+    margin: auto;
+    transform: translateY(-630px);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 40px;
+}
+.text-divv{
+    width: 94%;
+    height: 45%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+.text-divv img{
+    width: 50%;
+    height: 50vh;
+    border-radius: 15px;
+}
+
+@media (max-width: 1000px) {
+
+    .img-page{
+        flex-wrap: wrap;
+        height: auto;
+        transform: translateY(-150px);
+    }
+
+    .div-1{
+        width: 25%;
+    }
+
+    .text-divv{
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .text-divv img{
+        width: 35%;
+        height: 25vh;
+        transform: translateY(200px);
+        
+    }
+
+    .divv1{
+        width: 45%;
+        height: 250px;
+    }
+    .text-23{
+         transform: translateY(-250px);
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .img-page{
+        flex-direction: column;
+        transform: translateY(150px);
+    }
+
+    .div-1{
+        width: 90%;
+        height: auto;
+    }
+
+    .img22{
+        height: 180px;
+    }
+
+    .text-22{
+        transform: translateY(-120px);
+    }
+
+    .width-11{
+        transform: translateY(-100px);
+        gap: 20px;
+    }
+
+    .text-divv{
+        flex-direction: column;
+        gap: 20px;
+        display: none;
+    }
+
+    .divv1{
+        width: 95%;
+        height: 200px;
+    }
+
+}
+
+@media (max-width: 480px){
+
+    .text-23{
+        font-size: 26px;
+    }
+
+    .btn-2{
+        font-size: 14px;
+    }
+
+    .img22{
+        height: 160px;
+    }
+
+}
