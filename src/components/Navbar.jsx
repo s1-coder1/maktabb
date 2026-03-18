@@ -26,11 +26,11 @@ const Navbar = () => {
 
       <div className="navbar-bottom">
         <nav>
-          <a href={'/'}>Bosh sahifa</a>
+          <a href='/Home'>Bosh sahifa</a>
           <a href="#">Hodimlar</a>
           <a href="#">Yangiliklar</a>
           <a href="#">Aloqa</a>
-          <a href={'/gallery'}>Galerya</a>
+          <a href='/gallery'>Galerya</a>
         </nav>
 
         <select className="lang-select">
